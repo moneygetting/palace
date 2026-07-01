@@ -1,0 +1,6 @@
+{
+  "name": "Student Palace",
+  "description": "A high-performance backend microservice and Wix integration dashboard for university student digital stalls, featuring secure cryptographic ticketing, handshakes, and transaction logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
